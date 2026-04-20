@@ -1,0 +1,184 @@
+/* Animaciones individuales */
+
+body {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 20px 0;
+    padding: 20px;
+    background: #ffffff;
+background: radial-gradient(circle farthest-corner at top center, #ffffff 2%, #1e90ff 50%, rgb(27,255,122) 80%);
+background: -webkit-radial-gradient(circle farthest-corner at top center, #ffffff 2%, #1e90ff 50%, rgb(27,255,122) 80%);
+background: -moz-radial-gradient(circle farthest-corner at top center, #ffffff 2%, #1e90ff 50%, rgb(27,255,122) 80%);
+}
+
+
+
+    .mover {
+        width: 100px;
+        height: 100px;
+        color: white;
+        text-align: center; 
+        margin-bottom: 10px;
+        animation: moverAnim 3s infinite ease-in-out;
+        background-image: url("./img/icon\ usuario.webp");
+        background-size: cover;
+        background-position: center;
+    }
+
+ 
+    .escalar {
+        width: 500px;
+        height: 100px;
+        margin-bottom: 10px;
+        animation: escalarAnim 3s infinite ease-in-out;
+        background-image: url("./img/titulo\ frutiger.png");
+        background-size: cover;
+        background-position: center;
+         position: absolute;
+    top: 15%;
+    left: 35%;
+    }
+ 
+    .rotar {
+        width: 100px;
+        height: 100px;
+        margin-bottom: 10px;
+        animation: rotarAnim 3s infinite linear;
+        background-image: url("./img/icon\ cd\ musica.png");
+        background-size: cover;
+        background-position: center;
+    }
+ 
+    .color {
+        width: 1590px;
+        height: 50px;
+        background-color: crimson;
+        color: white;
+        text-align: center;
+        margin-bottom: 10px;
+        animation: colorAnim 3s infinite ease-in-out;
+    }
+
+    /* DISPLAY: INLINE */
+.inline {
+    display: inline-block;
+    width: 120px;
+    height: 120px;
+    margin: 5px;
+    background-size: cover;
+    background-position: center;
+}
+
+.img1 { background-image: url(".//img/windows\ xp\ logo.png"); }
+.img2 { background-image: url("./img/windows\ vista.png"); }
+.img3 { background-image: url("./img/logo\ windows\ frutiger.png"); }
+
+/* DISPLAY: BLOCK */
+.block {
+    width: 200px;
+    height: 200px;
+    padding: 30px;
+    margin: 5px;
+    display: block;
+    background-size: cover;
+    background-position: center;
+}
+.img4 { background-image: url("./img/computer.png"); }
+.img5 { background-image: url("./img/mouse.png"); }
+.img6 { background-image: url("./img/reproductor.png"); }
+
+/* DISPLAY INLINE-BLOCK */
+.inline-block {
+    width: 150px;
+    height: 200px;
+    margin: 5px;
+    display: inline-block;
+    background-size: cover;
+    background-position: center;
+    vertical-align:top;     
+}
+.img7 { background-image: url("./img/llavero1.png"); }
+.img8 { background-image: url("./img/llavero2.png"); }
+.img9 { background-image: url("./img/llavero3.png"); }
+    
+
+
+.titulo {
+    font-weight: bold;
+    margin-top: 20px;
+}
+table {
+    border-collapse: collapse;
+    margin-bottom: 20px;
+    background-color: rgb(255, 255, 255);
+}
+th, td {
+    border: 1px solid black;
+    padding: 8px 12px;
+}
+th {
+    background-color: rgb(26, 255, 102);
+    color: rgb(0, 0, 0);
+}
+ 
+    /* Keyframes */
+    @keyframes moverAnim {
+        0% {
+            transform: translateX(0);
+        }
+ 
+        100% {
+            transform: translateX(150px);
+        }
+    }
+ 
+    @keyframes escalarAnim {
+        0% {
+            transform: scale(1);
+        }
+ 
+        100% {
+            transform: scale(1.5);
+        }
+    }
+ 
+    @keyframes rotarAnim {
+        0% {
+            transform: rotate(0deg);
+        }
+ 
+        100% {
+            transform: rotate(360deg);
+        }
+    }
+ 
+    @keyframes colorAnim {
+        0% {
+            background-color: rgb(27, 255, 122);
+        }
+ 
+        100% {
+            background-color: dodgerblue;
+        }
+    }
+
+    
+ 
+.verde {
+        width: 100px;
+      height: 100px;
+      position: fixed; /* Requisito para z-index */
+      background-color: rgb(27, 255, 122);
+      top: 650px;
+      left: 1500px;
+      z-index: 0;
+    }
+ 
+.azul {
+        width: 100px;
+      height: 100px;
+      position: fixed;
+      background-color: dodgerblue;
+      top: 620px;
+      left: 1470px;
+      z-index: 1;
+    }
